@@ -1,0 +1,21 @@
+{
+  "name": "ohm8-cafe-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website for Ohm8 Café, Thiruvarur — sweets, snacks, cakes and filter coffee. Static pages + Express enquiry API.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./public/css/styles.css --minify",
+    "dev": "node scripts/dev.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
