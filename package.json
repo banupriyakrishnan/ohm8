@@ -10,7 +10,8 @@
   "scripts": {
     "build": "tailwindcss -i ./src/input.css -o ./public/css/styles.css --minify",
     "dev": "node scripts/dev.js",
-    "start": "node server.js"
+    "start": "node server.js",
+    "deploy": "bash scripts/deploy.sh"
   },
   "dependencies": {
     "express": "^4.21.2"
